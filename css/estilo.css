@@ -132,3 +132,26 @@ a.carta-enlace:hover{transform:translateY(-6px);transition:transform .2s}
 
 img.tapa{display:block;object-fit:cover;box-shadow:0 0 0 1px var(--filete)}
 img.caratula{height:auto}
+
+/* ===== Bloque didáctico: poema original y adaptación libre ===== */
+.poema-origen{border-top:1px solid var(--filete);margin-top:42px;padding-top:32px}
+.poema-origen h2{font-size:1.3rem;margin:10px 0 18px}
+.poema-origen h3{font-size:1.02rem;margin:28px 0 12px;color:var(--crema)}
+.poema-origen .nota-libre{margin:0 0 24px;padding:14px 18px;border-left:3px solid var(--acento);background:rgba(241,225,192,.04);color:var(--crema-apagado);font-size:.96rem;max-width:38em}
+.poema-origen .nota-libre strong{color:var(--crema)}
+.poema-texto{margin:18px 0 22px;padding:22px 24px;border:1px solid var(--filete);background:var(--tinta);border-radius:6px;max-width:34em}
+.poema-texto .estrofa{margin:0 0 18px;line-height:1.78;font-style:italic;color:var(--crema)}
+.poema-texto .estrofa:last-child{margin-bottom:0}
+.poema-texto .parte-num{font-family:var(--display);font-size:.82rem;letter-spacing:.22em;color:var(--crema-apagado);margin:0 0 10px;font-style:normal}
+.poema-traduccion{margin:0 0 24px;max-width:34em;border:1px solid var(--filete);border-radius:6px;padding:12px 18px;background:rgba(255,255,255,.02)}
+.poema-traduccion summary{cursor:pointer;font-family:var(--display);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--crema)}
+.poema-traduccion .poema-texto{border:0;background:transparent;padding:14px 0 4px;margin:0}
+.claves{margin:0 0 22px;padding-left:20px;max-width:38em;color:var(--crema-apagado)}
+.claves li{margin-bottom:10px}
+.claves strong{color:var(--crema)}
+.salto-poema{margin:-6px 0 22px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.salto-poema a{text-decoration:none;border-bottom:1px solid var(--filete);color:var(--crema-apagado);padding-bottom:2px}
+.salto-poema a:hover{color:var(--crema);border-bottom-color:var(--crema)}
+.preguardado-caja{margin:0 0 26px;padding:22px 24px;border:1px solid var(--filete);border-left:3px solid var(--acento);background:var(--tinta);border-radius:4px}
+.preguardado-caja p{margin:0 0 8px;max-width:36em}
+.preguardado-caja p:last-child{margin-bottom:0;color:var(--crema-apagado);font-size:.94rem}
